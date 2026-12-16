@@ -159,14 +159,14 @@ function render(){
       <td><span class="pill ${r.status==='Paid'?'paid':'topay'}">${r.status}</span>${r.flagged?' <span class="pill flag">Flagged</span>':''}</td>
       <td><strong>${r.payee}</strong></td><td>${r.project_role}</td>
       <td>${fmtD(r.date_sent_in)}</td><td class="amount">${amt(r.amount)}</td>
-      <td>${r.budget_envelope!=null ? fmt$(r.budget_envelope) : '—'}</td>
-      <td class="${r.budget_variance>0 ? 'overdue' : ''}">${r.budget_variance!=null ? (r.budget_variance>0?'+':'')+fmt$(r.budget_variance).replace('$-','-$') : '—'}</td>
+      <td>${censor(r.budget_envelope)}</td>
+      <td class="${r.budget_variance>0 ? 'overdue' : ''}">${censorSigned(r.budget_variance)}</td>
       <td class="due">${fmtD(r.final_due_date)}</td>
       <td class="${dcls}">${r.status==='Paid' ? '—' : (d<0 ? Math.abs(d)+' overdue' : d)}</td>
       <td>${r.late_fee}</td>
       <td><span aria-label="Payment details hidden">••••••••</span><div class="muted">${DATA.payment_sheet_url ? `<a href="${DATA.payment_sheet_url}" target="_blank" rel="noopener">Reveal in private sheet</a>` : r.payment_details}</div></td>
       <td>${fmtD(r.date_paid)}</td><td class="notes">${r.notes}</td></tr>`;
-  }).join('') || '<tr><td colspan="14">No invoices match.</td></tr>';
+  }).join('') || '<tr><td colspan="13">No invoices match.</td></tr>';
 }
 document.getElementById('filters').addEventListener('click', e => {
   if(e.target.tagName!=='BUTTON') return;
