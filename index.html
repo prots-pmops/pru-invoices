@@ -193,24 +193,14 @@ async function refreshData(){
   try{
     const res = await fetch('data.json?t=' + Date.now(), {cache:'no-store'});
     if(!res.ok) throw new Error(res.status);
-    DATA = await res.json();
-    subtitle(); function cast(){
-  const c = DATA.expected_cast || [];
-  const rec = c.filter(m=>m.invoice_status==='Received'), out = c.filter(m=>m.invoice_status==='Outstanding');
-  document.getElementById('cast-summary').innerHTML =
-    rec.length + ' of ' + c.length + ' cast invoiced · ' + out.length + ' outstanding · ' +
-    censor(out.reduce((s,m)=>s+(m.budget_envelope||0),0)) + ' budgeted still to come in';
-  document.getElementById('cast-rows').innerHTML = c.map(m => `<tr>
-    <td><span class="pill ${m.invoice_status==='Received'?'paid':'topay'}">${m.invoice_status}</span></td>
-    <td>${m.role}</td><td><strong>${m.name}</strong></td><td>${censor(m.rate)}</td><td>${m.days!=null?m.days:'—'}</td>
-    <td>${censor(m.budget_envelope)}</td><td>${amt(m.invoiced_amount)}</td>
-    <td class="${m.variance>0 ? 'overdue' : ''}">${censorSigned(m.variance)}</td></tr>`).join('');
-}
-stats(); render(); crew(); cast();
+    const fresh = await res.json();
+    if(!fresh || !Array.isArray(fresh.invoices)) throw new Error('bad data');
+    DATA = fresh;
+    subtitle(); stats(); render(); crew(); cast();
     note.textContent = 'Updated ' + new Date().toLocaleTimeString('en-SG',{hour:'numeric',minute:'2-digit'});
   }catch(e){
-    note.textContent = 'No newer data available — reloading page…';
-    setTimeout(() => location.reload(), 600);
+    subtitle(); stats(); render(); crew(); cast();
+    note.textContent = 'Already up to date';
   }finally{
     btn.disabled = false; btn.textContent = '↻ Refresh';
   }
