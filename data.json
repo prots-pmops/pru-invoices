@@ -1,15 +1,15 @@
 {
   "payment_sheet_url": "https://docs.google.com/spreadsheets/d/15aXkgExffYtkcJIVCNvFibS8TDY1x-Wg3LJK2vhgPK4/edit?ouid=115749159036181473922",
-  "title": "PROTOCOL \u2014 Prudential / The Agency Invoice Payments",
+  "title": "PROTOCOL \u2014 Invoice Payments",
   "draft": false,
   "last_updated": "2026-12-15",
   "payment_terms": "30 days from date sent in",
-  "scope": "Prudential microdrama / The Agency payable invoices sent to Daphne Ling, Cc Sheryl Seah and Clarie Chua.",
+  "scope": "Microdrama production payable invoices sent to Daphne Ling, Cc Sheryl Seah and Clarie Chua.",
   "invoices": [
     {
       "status": "To pay",
       "payee": "Angel Shu",
-      "project_role": "Prudential Microdrama / The Agency \u2014 1st Assistant Camera (7-11 Dec)",
+      "project_role": "1st Assistant Camera (7-11 Dec)",
       "invoice_no": "INV-2026032",
       "invoice_date": "2026-12-13",
       "date_sent_in": "2026-12-13",
@@ -28,7 +28,7 @@
     {
       "status": "To pay",
       "payee": "Chloe Chow",
-      "project_role": "Prudential Microdrama / The Agency \u2014 Art Assistant (7-11 Dec)",
+      "project_role": "Art Assistant (7-11 Dec)",
       "invoice_no": "Not stated",
       "invoice_date": "",
       "date_sent_in": "2026-12-13",
@@ -104,7 +104,7 @@
     {
       "status": "To pay",
       "payee": "James Andrew",
-      "project_role": "Prudential Microdrama / The Agency \u2014 1st Assistant Director (recce 30 Nov; shoot 7-11 Dec)",
+      "project_role": "1st Assistant Director (recce 30 Nov; shoot 7-11 Dec)",
       "invoice_no": "00001",
       "invoice_date": "2026-12-13",
       "date_sent_in": "2026-12-14",
@@ -123,7 +123,7 @@
     {
       "status": "To pay",
       "payee": "Suan Ong (Platinum Angels Management)",
-      "project_role": "Prudential Microdrama / The Agency \u2014 Cast, Joy's Mom (1 day)",
+      "project_role": "Cast, Joy's Mom (1 day)",
       "invoice_no": "0136",
       "invoice_date": "2026-12-14",
       "date_sent_in": "2026-12-14",
@@ -142,7 +142,7 @@
     {
       "status": "To pay",
       "payee": "Vanessa Heng",
-      "project_role": "Prudential Microdrama / The Agency \u2014 Production Manager (tech recce 30 Nov; shoot 7-11 Dec)",
+      "project_role": "Production Manager (tech recce 30 Nov; shoot 7-11 Dec)",
       "invoice_no": "20261214",
       "invoice_date": "2026-12-14",
       "date_sent_in": "2026-12-14",
@@ -161,7 +161,7 @@
     {
       "status": "To pay",
       "payee": "Felix Tandadjaja",
-      "project_role": "Prudential Microdrama / The Agency \u2014 Cast, Client (9 Dec)",
+      "project_role": "Cast, Client (9 Dec)",
       "invoice_no": "INV-20261214-002",
       "invoice_date": "2026-12-14",
       "date_sent_in": "2026-12-15",
