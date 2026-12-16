@@ -18,7 +18,7 @@ main{padding:0}
 .stat:nth-child(1){background:#f7c6da}.stat:nth-child(2){background:#bcd7f5}
 .stat:nth-child(3){background:#f7d774}.stat:nth-child(4){background:#f3e9d2}
 .stat:nth-child(5){background:#f7c6da}.stat:nth-child(6){background:#bcd7f5}
-.stat:nth-child(7){background:#f7d774}.stat:nth-child(8){background:#f3e9d2}
+.stat:nth-child(7){background:#f7d774}.stat:nth-child(8){background:#f3e9d2}.stat:nth-child(9){background:#bcd7f5}.stat:nth-child(10){background:#f7c6da}
 .stat .label{font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:#5c5548;font-weight:700}
 .stat .value{font-size:27px;font-weight:800;margin-top:5px;letter-spacing:-.01em}
 .stat .hint{font-size:13px;color:#5c5548;margin-top:2px}
@@ -141,7 +141,9 @@ function stats(){
     ['Due within 7 days', soon.length, soon.length ? fmt$(sum(soon)) : 'nothing due this week'],
     ['Flagged to confirm', inv.filter(r=>r.flagged).length, 'before paying'],
     ['Crew invoiced', (DATA.expected_crew||[]).filter(m=>m.invoice_status==='Received').length + ' of ' + (DATA.expected_crew||[]).length, 'expected crew list'],
-    ['Cast invoiced', (DATA.expected_cast||[]).filter(m=>m.invoice_status==='Received').length + ' of ' + (DATA.expected_cast||[]).length, 'expected cast list'], 
+    ['Cast invoiced', (DATA.expected_cast||[]).filter(m=>m.invoice_status==='Received').length + ' of ' + (DATA.expected_cast||[]).length, 'expected cast list'],
+    ['Crew budget projected', censor((DATA.expected_crew||[]).reduce((s,m)=>s+(m.budget_envelope||0),0)), 'total expected crew'],
+    ['Cast budget projected', censor((DATA.expected_cast||[]).reduce((s,m)=>s+(m.budget_envelope||0),0)), 'total expected cast'], 
   ];
   document.getElementById('stats').innerHTML = cards.map(c =>
     `<div class="stat"><div class="label">${c[0]}</div><div class="value">${c[1]}</div><div class="hint">${c[2]}</div></div>`).join('');
