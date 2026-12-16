@@ -169,7 +169,7 @@ function render(){
   }).join('') || '<tr><td colspan="13">No invoices match.</td></tr>';
 }
 document.getElementById('filters').addEventListener('click', e => {
-  if(e.target.tagName!=='BUTTON') return;
+  if(e.target.tagName!=='BUTTON' || !e.target.dataset.f) return;
   filter = e.target.dataset.f;
   document.querySelectorAll('#filters button').forEach(b=>b.classList.toggle('active', b===e.target));
   render();
