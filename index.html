@@ -134,7 +134,9 @@ function stats(){
   const overdue = toPay.filter(r=>daysLeft(r)<0), soon = toPay.filter(r=>daysLeft(r)>=0 && daysLeft(r)<=7);
   const next = toPay.length ? toPay.map(r=>r.final_due_date).sort()[0] : null;
   const cards = [
-    ['To pay', fmt$(sum(toPay)), toPay.length + ' invoice(s)'],
+    ['Crew to pay', amt(toPay.filter(r=>r.category==='crew').reduce((s,r)=>s+r.amount,0)), toPay.filter(r=>r.category==='crew').length + ' invoice(s)'],
+    ['Cast to pay', amt(toPay.filter(r=>r.category==='cast').reduce((s,r)=>s+r.amount,0)), toPay.filter(r=>r.category==='cast').length + ' invoice(s)'],
+    ['Other to pay', amt(toPay.filter(r=>r.category==='other').reduce((s,r)=>s+r.amount,0)), toPay.filter(r=>r.category==='other').length + ' invoice(s)'],
     ['Paid', fmt$(sum(paid)), paid.length + ' invoice(s)'],
     ['Next due date', next ? fmtD(next) : '—', next ? Math.min(...toPay.map(daysLeft)) + ' day(s) left' : 'nothing outstanding'],
     ['Overdue', overdue.length, overdue.length ? fmt$(sum(overdue)) + ' past due' : 'none — inside terms'],
