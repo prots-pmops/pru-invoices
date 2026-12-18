@@ -181,8 +181,8 @@
       "late_fee": "10% of total after 15 days past issue date, compoundable per 15-day block",
       "payment_details": "On file with Daphne / Clarie",
       "date_paid": null,
-      "notes": "QUERY: late fee 10% from 15 days after issue vs 30-day terms \u2014 pay by 31 Dec to avoid? Rate matches budget.",
-      "flagged": true,
+      "notes": "30-day terms. Rate matches budget.",
+      "flagged": false,
       "budget_envelope": 330,
       "budget_variance": 0.0
     },
