@@ -501,6 +501,16 @@
       "invoice_status": "Outstanding",
       "invoiced_amount": null,
       "variance": null
+    },
+    {
+      "role": "Assistant Editor",
+      "name": "Ava Ng",
+      "rate": 350,
+      "days": 5,
+      "budget_envelope": 1750,
+      "invoice_status": "Received",
+      "invoiced_amount": 1971.8,
+      "variance": 221.8
     }
   ],
   "expected_cast": [
