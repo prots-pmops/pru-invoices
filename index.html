@@ -136,7 +136,7 @@ function stats(){
   const cards = [
     ['Crew to pay', amt(toPay.filter(r=>r.category==='crew').reduce((s,r)=>s+r.amount,0)), toPay.filter(r=>r.category==='crew').length + ' invoice(s)'],
     ['Cast to pay', amt(toPay.filter(r=>r.category==='cast').reduce((s,r)=>s+r.amount,0)), toPay.filter(r=>r.category==='cast').length + ' invoice(s)'],
-    ['Other to pay', amt(toPay.filter(r=>r.category==='other').reduce((s,r)=>s+r.amount,0)), toPay.filter(r=>r.category==='other').length + ' invoice(s)'],
+    ...(toPay.some(r=>r.category==='other') ? [['Other to pay', amt(toPay.filter(r=>r.category==='other').reduce((s,r)=>s+r.amount,0)), toPay.filter(r=>r.category==='other').length + ' invoice(s)']] : []),
     ['Paid', fmt$(sum(paid)), paid.length + ' invoice(s)'],
     ['Next due date', next ? fmtD(next) : '—', next ? Math.min(...toPay.map(daysLeft)) + ' day(s) left' : 'nothing outstanding'],
     ['Overdue', overdue.length, overdue.length ? fmt$(sum(overdue)) + ' past due' : 'none — inside terms'],
