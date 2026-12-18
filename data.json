@@ -120,17 +120,17 @@
       "project_role": "Cast, Joy's Mom (1 day)",
       "invoice_date": "2026-12-14",
       "date_sent_in": "2026-12-14",
-      "amount": 500.0,
+      "amount": 350.0,
       "currency": "SGD",
       "terms_days": 30,
       "final_due_date": "2027-01-13",
       "late_fee": "Not stated",
       "payment_details": "On file with Daphne / Clarie",
       "date_paid": "",
-      "notes": "QUERY: check agreed hours with Sheryl \u2014 did not hit 12 hrs.",
-      "flagged": true,
+      "notes": "Corrected invoice: $350 half-day replaces earlier $500 version; matches budget.",
+      "flagged": false,
       "budget_envelope": 350,
-      "budget_variance": 150.0
+      "budget_variance": 0.0
     },
     {
       "status": "To pay",
@@ -275,6 +275,24 @@
       "flagged": false,
       "budget_envelope": 1947,
       "budget_variance": -216.1
+    },
+    {
+      "status": "To pay",
+      "payee": "Lincoln Yeo",
+      "project_role": "Director of Photography (scout 30 Nov; shoot 7-11 Dec)",
+      "invoice_date": "2026-12-18",
+      "date_sent_in": "2026-12-18",
+      "amount": 6237.02,
+      "currency": "SGD",
+      "terms_days": 30,
+      "final_due_date": "2027-01-17",
+      "late_fee": "Not stated",
+      "payment_details": "On file with Daphne / Clarie",
+      "date_paid": "",
+      "notes": "QUERY: $337.02 over envelope \u2014 location scout day $1,000 + claims $112.02; Malaury slate fee not itemised.",
+      "flagged": true,
+      "budget_envelope": 5900,
+      "budget_variance": 337.02
     }
   ],
   "expected_crew": [
@@ -294,9 +312,9 @@
       "rate": 1000,
       "days": 5,
       "budget_envelope": 5900,
-      "invoice_status": "Outstanding",
-      "invoiced_amount": null,
-      "variance": null
+      "invoice_status": "Received",
+      "invoiced_amount": 6237.02,
+      "variance": 337.02
     },
     {
       "role": "\"A\" 1st CA",
@@ -487,8 +505,8 @@
       "days": 0.5,
       "budget_envelope": 350,
       "invoice_status": "Received",
-      "invoiced_amount": 500.0,
-      "variance": 150.0
+      "invoiced_amount": 350.0,
+      "variance": 0.0
     },
     {
       "role": "Richard",
