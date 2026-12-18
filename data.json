@@ -285,8 +285,8 @@
       "late_fee": "Not stated",
       "payment_details": "On file with Daphne / Clarie",
       "date_paid": "",
-      "notes": "Rate matches budget; incl. 1hr OT + meal penalty and $31.40 dinner/transport claims.",
-      "flagged": false,
+      "notes": "QUERY: transport claim \u2014 trip screenshot/receipt not attached. Rate matches budget.",
+      "flagged": true,
       "budget_envelope": 1947,
       "budget_variance": -216.1,
       "category": "crew"
