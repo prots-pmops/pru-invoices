@@ -2,7 +2,7 @@
   "payment_sheet_url": "https://docs.google.com/spreadsheets/d/15aXkgExffYtkcJIVCNvFibS8TDY1x-Wg3LJK2vhgPK4/edit?ouid=115749159036181473922",
   "title": "PROTOCOL \u2014 Invoice Payments",
   "draft": false,
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-18",
   "payment_terms": "30 days from date sent in",
   "scope": "Microdrama production payable invoices sent to Daphne Ling, Cc Sheryl Seah and Clarie Chua.",
   "invoices": [
@@ -167,6 +167,114 @@
       "flagged": false,
       "budget_envelope": 450,
       "budget_variance": -75.0
+    },
+    {
+      "status": "To pay",
+      "payee": "Jarret Gan",
+      "project_role": "Grip #3 / Junior Electric (8 Dec)",
+      "invoice_date": "2026-12-16",
+      "date_sent_in": "2026-12-16",
+      "amount": 330.0,
+      "currency": "SGD",
+      "terms_days": 30,
+      "final_due_date": "2027-01-15",
+      "late_fee": "10% of total after 15 days past issue date, compoundable per 15-day block",
+      "payment_details": "On file with Daphne / Clarie",
+      "date_paid": null,
+      "notes": "QUERY: late fee 10% from 15 days after issue vs 30-day terms \u2014 pay by 31 Dec to avoid? Rate matches budget.",
+      "flagged": true,
+      "budget_envelope": 330,
+      "budget_variance": 0.0
+    },
+    {
+      "status": "To pay",
+      "payee": "Annalisa Yeo",
+      "project_role": "Cast, Nadine (7-9 Dec)",
+      "invoice_date": "2026-12-17",
+      "date_sent_in": "2026-12-17",
+      "amount": 1550.0,
+      "currency": "SGD",
+      "terms_days": 30,
+      "final_due_date": "2027-01-16",
+      "late_fee": "Not stated",
+      "payment_details": "On file with Daphne / Clarie",
+      "date_paid": "",
+      "notes": "2 full days + 1 half day = budgeted fee; no OT invoiced. Due-date year typo; tracker uses 16 Jan 2027.",
+      "flagged": false,
+      "budget_envelope": 1850,
+      "budget_variance": -300.0
+    },
+    {
+      "status": "To pay",
+      "payee": "Annette Lee",
+      "project_role": "Cast, Joy (5 shoot days + 1yr digital; milestone 1)",
+      "invoice_date": "2026-10-21",
+      "date_sent_in": "2026-12-17",
+      "amount": 19620.0,
+      "currency": "SGD",
+      "terms_days": 30,
+      "final_due_date": "2027-01-16",
+      "late_fee": "Not stated",
+      "payment_details": "On file with Daphne / Clarie",
+      "date_paid": "",
+      "notes": "QUERY: Milestone 1 = 30% of $65,400 incl. GST ($60,000 fee + $5,400 GST, no GST budget line); terms upon receipt vs 30 days; invoice dated 21 Oct.",
+      "flagged": true,
+      "budget_envelope": 60000,
+      "budget_variance": -40380.0
+    },
+    {
+      "status": "To pay",
+      "payee": "Dan Song",
+      "project_role": "Gaffer (recce 30 Nov; shoot 7-11 Dec)",
+      "invoice_date": "2026-12-17",
+      "date_sent_in": "2026-12-17",
+      "amount": 4204.71,
+      "currency": "SGD",
+      "terms_days": 30,
+      "final_due_date": "2027-01-16",
+      "late_fee": "Not stated",
+      "payment_details": "On file with Daphne / Clarie",
+      "date_paid": "",
+      "notes": "QUERY: $379.71 over envelope \u2014 recce day $550 + mileage/parking/petrol/meal claims $200.96; shoot, van and driving match budget.",
+      "flagged": true,
+      "budget_envelope": 3825,
+      "budget_variance": 379.71
+    },
+    {
+      "status": "To pay",
+      "payee": "Danial Juhari",
+      "project_role": "Grip #1 (6-12 Dec incl. collection/returns)",
+      "invoice_date": "2026-12-17",
+      "date_sent_in": "2026-12-17",
+      "amount": 2379.57,
+      "currency": "SGD",
+      "terms_days": 30,
+      "final_due_date": "2027-01-16",
+      "late_fee": "Not stated (OT terms only)",
+      "payment_details": "On file with Daphne / Clarie",
+      "date_paid": "",
+      "notes": "4 shoot days at budget rate; collection/returns + driving $840 vs $810 additional budget, total still under envelope.",
+      "flagged": false,
+      "budget_envelope": 2427,
+      "budget_variance": -47.43
+    },
+    {
+      "status": "To pay",
+      "payee": "Kayson Lau",
+      "project_role": "Grip #2 (7-11 Dec)",
+      "invoice_date": "2026-12-17",
+      "date_sent_in": "2026-12-17",
+      "amount": 1730.9,
+      "currency": "SGD",
+      "terms_days": 30,
+      "final_due_date": "2027-01-16",
+      "late_fee": "Not stated",
+      "payment_details": "On file with Daphne / Clarie",
+      "date_paid": "",
+      "notes": "Rate matches budget; incl. 1hr OT + meal penalty and $31.40 dinner/transport claims.",
+      "flagged": false,
+      "budget_envelope": 1947,
+      "budget_variance": -216.1
     }
   ],
   "expected_crew": [
@@ -236,9 +344,9 @@
       "rate": 550,
       "days": 5,
       "budget_envelope": 3825,
-      "invoice_status": "Outstanding",
-      "invoiced_amount": null,
-      "variance": null
+      "invoice_status": "Received",
+      "invoiced_amount": 4204.71,
+      "variance": 379.71
     },
     {
       "role": "Grip #1",
@@ -246,9 +354,9 @@
       "rate": 330,
       "days": 4,
       "budget_envelope": 2427,
-      "invoice_status": "Outstanding",
-      "invoiced_amount": null,
-      "variance": null
+      "invoice_status": "Received",
+      "invoiced_amount": 2379.57,
+      "variance": -47.43
     },
     {
       "role": "Grip #2",
@@ -256,9 +364,9 @@
       "rate": 330,
       "days": 5,
       "budget_envelope": 1947,
-      "invoice_status": "Outstanding",
-      "invoiced_amount": null,
-      "variance": null
+      "invoice_status": "Received",
+      "invoiced_amount": 1730.9,
+      "variance": -216.1
     },
     {
       "role": "Grip #3",
@@ -266,9 +374,9 @@
       "rate": 330,
       "days": 1,
       "budget_envelope": 330,
-      "invoice_status": "Outstanding",
-      "invoiced_amount": null,
-      "variance": null
+      "invoice_status": "Received",
+      "invoiced_amount": 330.0,
+      "variance": 0.0
     },
     {
       "role": "A1 Mixer",
@@ -368,9 +476,9 @@
       "rate": null,
       "days": 5,
       "budget_envelope": 60000,
-      "invoice_status": "Outstanding",
-      "invoiced_amount": null,
-      "variance": null
+      "invoice_status": "Received",
+      "invoiced_amount": 19620.0,
+      "variance": -40380.0
     },
     {
       "role": "Joy's Mom",
@@ -408,9 +516,9 @@
       "rate": 600,
       "days": 2.5,
       "budget_envelope": 1850,
-      "invoice_status": "Outstanding",
-      "invoiced_amount": null,
-      "variance": null
+      "invoice_status": "Received",
+      "invoiced_amount": 1550.0,
+      "variance": -300.0
     },
     {
       "role": "Shaun",
