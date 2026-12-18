@@ -285,8 +285,8 @@
       "late_fee": "Not stated",
       "payment_details": "On file with Daphne / Clarie",
       "date_paid": "",
-      "notes": "QUERY: transport claim \u2014 trip screenshot/receipt not attached. Rate matches budget.",
-      "flagged": true,
+      "notes": "Rate matches budget; transport screenshot requested.",
+      "flagged": false,
       "budget_envelope": 1947,
       "budget_variance": -216.1,
       "category": "crew"
