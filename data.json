@@ -22,7 +22,8 @@
       "notes": "30-day terms \u2014 due 12 Jan 2027. Rates, equipment and driving match budget.",
       "flagged": false,
       "budget_envelope": 4375,
-      "budget_variance": -226.25
+      "budget_variance": -226.25,
+      "category": "crew"
     },
     {
       "status": "To pay",
@@ -40,7 +41,8 @@
       "notes": "OT charged by the hour, rounded up. No invoice no./date/terms; due counted from email date.",
       "flagged": false,
       "budget_envelope": 1475,
-      "budget_variance": -175.0
+      "budget_variance": -175.0,
+      "category": "crew"
     },
     {
       "status": "To pay",
@@ -58,7 +60,8 @@
       "notes": "Rate matches budget. Highest late-fee risk \u2014 pay by 12 Jan.",
       "flagged": false,
       "budget_envelope": 1652,
-      "budget_variance": -212.2
+      "budget_variance": -212.2,
+      "category": "crew"
     },
     {
       "status": "To pay",
@@ -76,7 +79,8 @@
       "notes": "Due-date year typo on invoice; tracker uses 12 Jan 2027.",
       "flagged": false,
       "budget_envelope": 1475,
-      "budget_variance": -196.45
+      "budget_variance": -196.45,
+      "category": "crew"
     },
     {
       "status": "To pay",
@@ -94,7 +98,8 @@
       "notes": "Transport claims $221.80 (receipts attached) \u2014 check against transport budget; no OT/additional line was budgeted.",
       "flagged": false,
       "budget_envelope": 1750,
-      "budget_variance": 221.8
+      "budget_variance": 221.8,
+      "category": "other"
     },
     {
       "status": "To pay",
@@ -112,7 +117,8 @@
       "notes": "Includes $600 recce day (separately budgeted) + $39.40 claims; no OT invoiced.",
       "flagged": false,
       "budget_envelope": 3540,
-      "budget_variance": 99.4
+      "budget_variance": 99.4,
+      "category": "crew"
     },
     {
       "status": "To pay",
@@ -130,7 +136,8 @@
       "notes": "Corrected invoice: $350 half-day replaces earlier $500 version; matches budget.",
       "flagged": false,
       "budget_envelope": 350,
-      "budget_variance": 0.0
+      "budget_variance": 0.0,
+      "category": "cast"
     },
     {
       "status": "To pay",
@@ -148,7 +155,8 @@
       "notes": "QUERY: Tech recce + prep/returns $1,360 vs $1,100 additional-fees budget. Late fee 10% every 7 days.",
       "flagged": true,
       "budget_envelope": 3755,
-      "budget_variance": 158.75
+      "budget_variance": 158.75,
+      "category": "crew"
     },
     {
       "status": "To pay",
@@ -166,7 +174,8 @@
       "notes": "3-hour shoot; pay by 13 Jan.",
       "flagged": false,
       "budget_envelope": 450,
-      "budget_variance": -75.0
+      "budget_variance": -75.0,
+      "category": "cast"
     },
     {
       "status": "To pay",
@@ -184,7 +193,8 @@
       "notes": "30-day terms. Rate matches budget.",
       "flagged": false,
       "budget_envelope": 330,
-      "budget_variance": 0.0
+      "budget_variance": 0.0,
+      "category": "crew"
     },
     {
       "status": "To pay",
@@ -202,7 +212,8 @@
       "notes": "2 full days + 1 half day = budgeted fee; no OT invoiced. Due-date year typo; tracker uses 16 Jan 2027.",
       "flagged": false,
       "budget_envelope": 1850,
-      "budget_variance": -300.0
+      "budget_variance": -300.0,
+      "category": "cast"
     },
     {
       "status": "To pay",
@@ -220,7 +231,8 @@
       "notes": "QUERY: Milestone 1 = 30% of $65,400 incl. GST ($60,000 fee + $5,400 GST, no GST budget line); terms upon receipt vs 30 days; invoice dated 21 Oct.",
       "flagged": true,
       "budget_envelope": 60000,
-      "budget_variance": -40380.0
+      "budget_variance": -40380.0,
+      "category": "cast"
     },
     {
       "status": "To pay",
@@ -238,7 +250,8 @@
       "notes": "QUERY: $379.71 over envelope \u2014 recce day $550 + mileage/parking/petrol/meal claims $200.96; shoot, van and driving match budget.",
       "flagged": true,
       "budget_envelope": 3825,
-      "budget_variance": 379.71
+      "budget_variance": 379.71,
+      "category": "crew"
     },
     {
       "status": "To pay",
@@ -256,7 +269,8 @@
       "notes": "4 shoot days at budget rate; collection/returns + driving $840 vs $810 additional budget, total still under envelope.",
       "flagged": false,
       "budget_envelope": 2427,
-      "budget_variance": -47.43
+      "budget_variance": -47.43,
+      "category": "crew"
     },
     {
       "status": "To pay",
@@ -274,7 +288,8 @@
       "notes": "Rate matches budget; incl. 1hr OT + meal penalty and $31.40 dinner/transport claims.",
       "flagged": false,
       "budget_envelope": 1947,
-      "budget_variance": -216.1
+      "budget_variance": -216.1,
+      "category": "crew"
     },
     {
       "status": "To pay",
@@ -292,7 +307,8 @@
       "notes": "QUERY: $337.02 over envelope \u2014 location scout day $1,000 + claims $112.02; Malaury slate fee not itemised.",
       "flagged": true,
       "budget_envelope": 5900,
-      "budget_variance": 337.02
+      "budget_variance": 337.02,
+      "category": "crew"
     }
   ],
   "expected_crew": [
