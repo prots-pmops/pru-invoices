@@ -178,7 +178,7 @@
       "currency": "SGD",
       "terms_days": 30,
       "final_due_date": "2027-01-15",
-      "late_fee": "10% of total after 15 days past issue date, compoundable per 15-day block",
+      "late_fee": "30-day terms as agreed",
       "payment_details": "On file with Daphne / Clarie",
       "date_paid": null,
       "notes": "30-day terms. Rate matches budget.",
