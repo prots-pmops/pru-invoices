@@ -352,7 +352,7 @@
       "rate": null,
       "days": null,
       "budget_envelope": null,
-      "invoice_status": "With Lincoln",
+      "invoice_status": "Received (with Lincoln)",
       "invoiced_amount": null,
       "variance": null
     },
