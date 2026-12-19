@@ -2,7 +2,7 @@
   "payment_sheet_url": "https://docs.google.com/spreadsheets/d/15aXkgExffYtkcJIVCNvFibS8TDY1x-Wg3LJK2vhgPK4/edit?ouid=115749159036181473922",
   "title": "PROTOCOL \u2014 Invoice Payments",
   "draft": false,
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "payment_terms": "30 days from date sent in",
   "scope": "Microdrama production payable invoices sent to Daphne Ling, Cc Sheryl Seah and Clarie Chua.",
   "invoices": [
@@ -285,11 +285,30 @@
       "late_fee": "Not stated",
       "payment_details": "On file with Daphne / Clarie",
       "date_paid": "",
-      "notes": "Rate matches budget; transport screenshot requested.",
+      "notes": "Rate matches budget; transport receipt attached (updated invoice 18 Dec).",
       "flagged": false,
       "budget_envelope": 1947,
       "budget_variance": -216.1,
       "category": "crew"
+    },
+    {
+      "status": "To pay",
+      "payee": "Kasimir Poh Cieslak",
+      "project_role": "Cast, Shaun (3 days)",
+      "invoice_date": "2026-12-18",
+      "date_sent_in": "2026-12-18",
+      "amount": 2400.0,
+      "currency": "SGD",
+      "terms_days": 30,
+      "final_due_date": "2027-01-17",
+      "late_fee": "Not stated",
+      "payment_details": "On file with Daphne / Clarie",
+      "date_paid": "",
+      "notes": "3 days at budget rate; no OT invoiced.",
+      "flagged": false,
+      "budget_envelope": 3000,
+      "budget_variance": -600.0,
+      "category": "cast"
     },
     {
       "status": "To pay",
@@ -570,9 +589,9 @@
       "rate": 800,
       "days": 3,
       "budget_envelope": 3000,
-      "invoice_status": "Outstanding",
-      "invoiced_amount": null,
-      "variance": null
+      "invoice_status": "Received",
+      "invoiced_amount": 2400.0,
+      "variance": -600.0
     },
     {
       "role": "Client",
