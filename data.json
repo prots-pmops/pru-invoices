@@ -328,6 +328,25 @@
       "budget_envelope": 5900,
       "budget_variance": 337.02,
       "category": "crew"
+    },
+    {
+      "status": "To pay",
+      "payee": "Lim Li Lian",
+      "project_role": "Cast, Client 1 (3 hrs)",
+      "invoice_date": "2026-12-20",
+      "date_sent_in": "2026-12-20",
+      "amount": 150.0,
+      "currency": "SGD",
+      "terms_days": 30,
+      "final_due_date": "2027-01-19",
+      "late_fee": "Not stated",
+      "payment_details": "On file with Daphne / Clarie",
+      "date_paid": "",
+      "notes": "3 hrs at $50/hr (shoot exceeded by 1 hr); under budget envelope.",
+      "flagged": false,
+      "budget_envelope": 200,
+      "budget_variance": -50.0,
+      "category": "other"
     }
   ],
   "expected_crew": [
