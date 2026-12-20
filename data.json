@@ -328,25 +328,6 @@
       "budget_envelope": 5900,
       "budget_variance": 337.02,
       "category": "crew"
-    },
-    {
-      "status": "To pay",
-      "payee": "Scott Lim",
-      "project_role": "BTS Camera Operator (7, 10, 11 Dec)",
-      "invoice_date": "2026-12-11",
-      "date_sent_in": "2026-12-19",
-      "amount": 744.31,
-      "currency": "SGD",
-      "terms_days": 30,
-      "final_due_date": "2027-01-18",
-      "late_fee": "Not stated",
-      "payment_details": "On file with Daphne / Clarie",
-      "date_paid": "",
-      "notes": "QUERY: Mixed invoice $1,104.31 total; $744.31 microdrama portion tracked here, $360 other projects excluded. Transport $84.31 \u2014 no trip screenshots; no budget line.",
-      "flagged": true,
-      "budget_envelope": null,
-      "budget_variance": null,
-      "category": "other"
     }
   ],
   "expected_crew": [
