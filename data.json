@@ -346,7 +346,7 @@
       "flagged": false,
       "budget_envelope": 200,
       "budget_variance": -50.0,
-      "category": "other"
+      "category": "cast"
     }
   ],
   "expected_crew": [
@@ -624,13 +624,13 @@
     },
     {
       "role": "Client",
-      "name": "Lilian",
+      "name": "Lim Li Lian",
       "rate": 100,
       "days": 0.5,
       "budget_envelope": 200,
-      "invoice_status": "Outstanding",
-      "invoiced_amount": null,
-      "variance": null
+      "invoice_status": "Received",
+      "invoiced_amount": 150.0,
+      "variance": -50.0
     },
     {
       "role": "Megan",
