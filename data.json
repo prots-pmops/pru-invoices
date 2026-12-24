@@ -2,7 +2,7 @@
   "payment_sheet_url": "https://docs.google.com/spreadsheets/d/15aXkgExffYtkcJIVCNvFibS8TDY1x-Wg3LJK2vhgPK4/edit?ouid=115749159036181473922",
   "title": "PROTOCOL \u2014 Invoice Payments",
   "draft": false,
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-24",
   "payment_terms": "30 days from date sent in",
   "scope": "Microdrama production payable invoices sent to Daphne Ling, Cc Sheryl Seah and Clarie Chua.",
   "invoices": [
@@ -347,6 +347,44 @@
       "budget_envelope": 200,
       "budget_variance": -50.0,
       "category": "cast"
+    },
+    {
+      "status": "To pay",
+      "payee": "Denise Elisha",
+      "project_role": "Sound Recordist / A1 Mixer (7-11 Dec)",
+      "invoice_date": "2026-12-23",
+      "date_sent_in": "2026-12-23",
+      "amount": 3100.6,
+      "currency": "SGD",
+      "terms_days": 30,
+      "final_due_date": "2027-01-22",
+      "late_fee": "10% per week overdue interest",
+      "payment_details": "On file with Daphne / Clarie",
+      "date_paid": "",
+      "notes": "Rate matches budget (5 days); transport $200.60 (receipts attached) + gear $150 have no budget line \u2014 total under envelope incl. OT contingency. Late fee 10%/week.",
+      "flagged": false,
+      "budget_envelope": 3245,
+      "budget_variance": -144.4,
+      "category": "crew"
+    },
+    {
+      "status": "To pay",
+      "payee": "Terri Tan",
+      "project_role": "Cast, Megan (11 Dec)",
+      "invoice_date": "2026-12-23",
+      "date_sent_in": "2026-12-23",
+      "amount": 1000.0,
+      "currency": "SGD",
+      "terms_days": 30,
+      "final_due_date": "2027-01-22",
+      "late_fee": "Not stated",
+      "payment_details": "On file with Daphne / Clarie",
+      "date_paid": "",
+      "notes": "1 day (12 hrs) at $1,000 vs $1,200 budget rate; no terms stated \u2014 due counted from email date.",
+      "flagged": false,
+      "budget_envelope": 1500,
+      "budget_variance": -500.0,
+      "category": "cast"
     }
   ],
   "expected_crew": [
@@ -456,9 +494,9 @@
       "rate": 550,
       "days": 5,
       "budget_envelope": 3245,
-      "invoice_status": "Outstanding",
-      "invoiced_amount": null,
-      "variance": null
+      "invoice_status": "Received",
+      "invoiced_amount": 3100.6,
+      "variance": -144.4
     },
     {
       "role": "A2 Mixer",
@@ -638,9 +676,9 @@
       "rate": 1200,
       "days": 1,
       "budget_envelope": 1500,
-      "invoice_status": "Outstanding",
-      "invoiced_amount": null,
-      "variance": null
+      "invoice_status": "Received",
+      "invoiced_amount": 1000.0,
+      "variance": -500.0
     }
   ]
 }
