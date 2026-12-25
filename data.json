@@ -2,7 +2,7 @@
   "payment_sheet_url": "https://docs.google.com/spreadsheets/d/15aXkgExffYtkcJIVCNvFibS8TDY1x-Wg3LJK2vhgPK4/edit?ouid=115749159036181473922",
   "title": "PROTOCOL \u2014 Invoice Payments",
   "draft": false,
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "payment_terms": "30 days from date sent in",
   "scope": "Microdrama production payable invoices sent to Daphne Ling, Cc Sheryl Seah and Clarie Chua.",
   "invoices": [
@@ -358,7 +358,7 @@
       "currency": "SGD",
       "terms_days": 30,
       "final_due_date": "2027-01-22",
-      "late_fee": "10% per week overdue interest",
+      "late_fee": "10% per week",
       "payment_details": "On file with Daphne / Clarie",
       "date_paid": "",
       "notes": "Rate matches budget (5 days); transport $200.60 (receipts attached) + gear $150 have no budget line \u2014 total under envelope incl. OT contingency. Late fee 10%/week.",
@@ -385,6 +385,44 @@
       "budget_envelope": 1500,
       "budget_variance": -500.0,
       "category": "cast"
+    },
+    {
+      "status": "To pay",
+      "payee": "Ong Ren Wei",
+      "project_role": "A2 Mixer (7-8 Dec)",
+      "invoice_date": "2026-12-24",
+      "date_sent_in": "2026-12-24",
+      "amount": 1000.0,
+      "currency": "SGD",
+      "terms_days": 30,
+      "final_due_date": "2027-01-23",
+      "late_fee": "Unspecified small fee for late payment",
+      "payment_details": "On file with Daphne / Clarie",
+      "date_paid": "",
+      "notes": "Rate matches budget (2 days); no OT/transport claimed. Late fee unspecified ('small fee').",
+      "flagged": false,
+      "budget_envelope": 1150,
+      "budget_variance": -150.0,
+      "category": "crew"
+    },
+    {
+      "status": "To pay",
+      "payee": "Clyde Kam",
+      "project_role": "\"B\" Camera Operator (7-11 Dec)",
+      "invoice_date": "2026-12-25",
+      "date_sent_in": "2026-12-25",
+      "amount": 2575.0,
+      "currency": "SGD",
+      "terms_days": 30,
+      "final_due_date": "2027-01-24",
+      "late_fee": "Not stated",
+      "payment_details": "On file with Daphne / Clarie",
+      "date_paid": "",
+      "notes": "QUERY: Transport receipt $26.50 (11 Dec) attached but not in invoice total \u2014 confirm if payable on top. Rate matches budget; shoot dates written as Nov on invoice.",
+      "flagged": true,
+      "budget_envelope": 2950,
+      "budget_variance": -375.0,
+      "category": "crew"
     }
   ],
   "expected_crew": [
@@ -424,9 +462,9 @@
       "rate": 500,
       "days": 5,
       "budget_envelope": 2950,
-      "invoice_status": "Outstanding",
-      "invoiced_amount": null,
-      "variance": null
+      "invoice_status": "Received",
+      "invoiced_amount": 2575.0,
+      "variance": -375.0
     },
     {
       "role": "\"B\" 1st CA",
@@ -504,9 +542,9 @@
       "rate": 500,
       "days": 2,
       "budget_envelope": 1150,
-      "invoice_status": "Outstanding",
-      "invoiced_amount": null,
-      "variance": null
+      "invoice_status": "Received",
+      "invoiced_amount": 1000.0,
+      "variance": -150.0
     },
     {
       "role": "Art Assist #1",
