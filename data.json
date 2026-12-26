@@ -456,8 +456,8 @@
       "late_fee": "Not stated",
       "payment_details": "On file with Daphne / Clarie",
       "date_paid": "",
-      "notes": "QUERY: Hair fee $500 \u2014 no budget line; combined $33,000 vs $36,000 envelope. Terms 7 days \u2014 due 1 Jan.",
-      "flagged": true,
+      "notes": "Hair fee approved; combined $33,000 vs $36,000 envelope. Terms 7 days \u2014 due 1 Jan.",
+      "flagged": false,
       "budget_envelope": 0,
       "budget_variance": 500.0,
       "category": "cast"
