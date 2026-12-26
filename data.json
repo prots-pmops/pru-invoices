@@ -2,7 +2,7 @@
   "payment_sheet_url": "https://docs.google.com/spreadsheets/d/15aXkgExffYtkcJIVCNvFibS8TDY1x-Wg3LJK2vhgPK4/edit?ouid=115749159036181473922",
   "title": "PROTOCOL \u2014 Invoice Payments",
   "draft": false,
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "payment_terms": "30 days from date sent in",
   "scope": "Microdrama production payable invoices sent to Daphne Ling, Cc Sheryl Seah and Clarie Chua.",
   "invoices": [
@@ -423,6 +423,44 @@
       "budget_envelope": 2950,
       "budget_variance": -375.0,
       "category": "crew"
+    },
+    {
+      "status": "To pay",
+      "payee": "Mrbrown (Lee Kin Mun)",
+      "project_role": "Cast, Richard (5 shoot days)",
+      "invoice_date": "2026-12-25",
+      "date_sent_in": "2026-12-25",
+      "amount": 32500.0,
+      "currency": "SGD",
+      "terms_days": 7,
+      "final_due_date": "2027-01-01",
+      "late_fee": "Not stated",
+      "payment_details": "On file with Daphne / Clarie",
+      "date_paid": "",
+      "notes": "$6,000 x 5 days + $2,500 loading; combined with hair fee $33,000 vs $36,000 envelope. Terms 7 days \u2014 due 1 Jan.",
+      "flagged": false,
+      "budget_envelope": 36000,
+      "budget_variance": -3500.0,
+      "category": "cast"
+    },
+    {
+      "status": "To pay",
+      "payee": "Mrbrown (Lee Kin Mun)",
+      "project_role": "Cast, Richard (hair cut/treatment)",
+      "invoice_date": "2026-12-25",
+      "date_sent_in": "2026-12-25",
+      "amount": 500.0,
+      "currency": "SGD",
+      "terms_days": 7,
+      "final_due_date": "2027-01-01",
+      "late_fee": "Not stated",
+      "payment_details": "On file with Daphne / Clarie",
+      "date_paid": "",
+      "notes": "QUERY: Hair fee $500 \u2014 no budget line; combined $33,000 vs $36,000 envelope. Terms 7 days \u2014 due 1 Jan.",
+      "flagged": true,
+      "budget_envelope": 0,
+      "budget_variance": 500.0,
+      "category": "cast"
     }
   ],
   "expected_crew": [
@@ -654,9 +692,9 @@
       "rate": null,
       "days": 5,
       "budget_envelope": 36000,
-      "invoice_status": "Outstanding",
-      "invoiced_amount": null,
-      "variance": null
+      "invoice_status": "Received",
+      "invoiced_amount": 33000.0,
+      "variance": -3000.0
     },
     {
       "role": "Auntie Norah",
